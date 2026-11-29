@@ -14,6 +14,10 @@
 - 最低系统：Android 7.0（API 24）｜目标 API 36
 - 权限：`INTERNET`、`RECORD_AUDIO`（语音输入）、`REQUEST_INSTALL_PACKAGES`（应用内更新）
 
+> **GitHub 直接下载（可复制到手机浏览器）**：
+> `https://github.com/jkoyli/deepseek_chat/raw/main/deepseek-chat/apk/dist/DeepSeekChat-v1.0.18.apk`
+> 仓库主页也提供下载入口：https://github.com/jkoyli/deepseek_chat
+
 ---
 
 ## 一、安装（手机端，只需一次）
