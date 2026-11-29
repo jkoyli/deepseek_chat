@@ -1,0 +1,10 @@
+{
+  "appId": "com.luoxi.deepseekchat",
+  "appName": "DeepSeek 聊天",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false}
+}

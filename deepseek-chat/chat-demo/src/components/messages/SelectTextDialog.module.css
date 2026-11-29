@@ -1,0 +1,48 @@
+.dialog {
+  width: 720px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--dsw-alias-label-tertiary);
+}
+
+.text {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46vh;
+  max-height: 60vh;
+  padding: 12px 14px;
+  border: 1px solid var(--dsw-alias-border-l2);
+  border-radius: 12px;
+  outline: none;
+  resize: none;
+  font: var(--dsw-font-markdown-base);
+  color: var(--dsw-alias-label-primary);
+  background-color: var(--dsw-alias-bg-base);
+  user-select: text;
+  -webkit-user-select: text;
+
+  &:focus {
+    border-color: var(--dsw-alias-brand-primary);
+  }
+}
+
+@media not all and (min-width: 768px) {
+  .dialog {
+    width: calc(100vw - 24px);
+  }
+
+  .text {
+    min-height: 42vh;
+    max-height: 56vh;
+  }
+}

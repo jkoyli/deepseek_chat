@@ -1,0 +1,13 @@
+{
+  "name": "deepseek-chat-apk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeepSeek 聊天 - 独立 Android 应用（浏览器直连 DeepSeek API）",
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/cli": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/share": "^8.0.3"
+  }
+}

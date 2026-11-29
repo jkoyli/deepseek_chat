@@ -1,0 +1,9 @@
+{
+    "versionName":  "1.0.18",
+    "versionCode":  19,
+    "apkPath":  "DeepSeekChat-v1.0.18.apk",
+    "size":  5062677,
+    "sha256":  "6f431c36dc7afc5dbe7d7fbddb0d975614cca0f0a3c2dd15b2b41b28c3adfbd7",
+    "publishedAt":  1795954845,
+    "notes":  "1.0.18\n- 会话列表改为跟手抽屉：从左侧区域内拖出时跟着手指移动，可以拉一半再左右微调，松手按当前位置（过半拉出、不到一半放回）自动吸附\n- 抽屉完整拉出、开合动画结束后才可点击，半开或动画中不会误触\n- 左上角按钮打开、点遮罩关闭都带平滑滑动动画，不再瞬间出现\n- 会话「⋯」里可单独选择模型；语音输入已修复授权问题；支持多服务商（DeepSeek / OpenAI 兼容 / Anthropic / Gemini）"
+}

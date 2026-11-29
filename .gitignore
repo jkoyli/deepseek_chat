@@ -1,0 +1,30 @@
+# 依赖 / 构建产物 / 缓存
+**/node_modules/
+**/.pnpm-store/
+**/.cache/
+**/.gradle/
+**/.kotlin/
+**/build/
+**/tmp/
+*.log
+.DS_Store
+Thumbs.db
+
+# 签名密钥（泄露后可能被用来伪造升级包，绝对不能公开）
+**/keystore.jks
+**/keystore.properties
+**/*.jks
+**/*.keystore
+
+# Android / Capacitor 生成物
+deepseek-chat/apk/gradle-home/
+deepseek-chat/apk/www/
+deepseek-chat/apk/tools/
+deepseek-chat/apk/android/local.properties
+deepseek-chat/apk/android/app/src/main/assets/public/
+deepseek-chat/apk/android/capacitor-cordova-android-plugins/build/
+deepseek-chat/apk/android/app/build/
+deepseek-chat/apk/android/build/
+
+# chat-demo 的旧 Git 历史备份
+deepseek-chat/chat-demo/.git-history-backup/
